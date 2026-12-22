@@ -7,9 +7,8 @@
 
 # 👨‍💻 About Me  
 - 🎓 B.Tech in **Electronics and Communication Engineering (ECE)** at **IIIT Una**  
-- 💼 Interned at **DRDO** (Microheater Modeling) and **CDAC** (Cybersecurity)  
-- 🛠️ Building projects in **full-stack web development, AI, maps, and real-time systems**  
-- 🔐 Hands-on experience in **ethical hacking, Nmap, Metasploit, malware behavior analysis**  
+- 💼 Interned at **DRDO** (Microheater Modeling).
+- 🛠️ Building projects in **full-stack web development, AI, maps, and real-time systems**   
 - 🎯 Passionate about creating products that merge **engineering + software + AI**  
 - ⚡ Fun fact: I love working on **API-driven apps, system design & smart automation tools**
 
