@@ -45,23 +45,19 @@
 
 ---
 
-🔹 **AI Career Coach**  
-*Next.js | Tailwind CSS | Gemini AI | Prisma*  
-> AI-powered career advisor capable of generating personalized job paths, resume reviews, and mock interviews.  
-> Built a modular backend using Prisma ORM and REST APIs.  
-> Implemented responsive UI for a seamless user experience.
 
----
-
-🔹 **CryptoTrack – Realtime Crypto Dashboard**  
-*React.js | CoinGecko API | Axios*  
-> Real-time cryptocurrency dashboard displaying live prices for multiple coins via CoinGecko API.  
-> Implemented intuitive search and filter in React for smooth navigation.  
-> Optimized API handling and rendering using Axios and incremental data fetching.
-
----
 
 # 🧪 Experience  
+
+### 💻 Neuronwise Innovations Pvt. Ltd. – Embedded Engineer Intern
+*April 2026 – August 2026 | Hybrid, Noida*
+
+- Developed **ESP32-S3 firmware using Embedded C/C++ and FreeRTOS** for a Cold Chain Monitoring and Control System.
+- Implemented a **non-blocking finite state machine (FSM)** for real-time system operations.
+- Integrated **STM32 communication using UART and JSON**, along with SPI and I2C peripherals.
+- Designed touchscreen HMI using **LVGL and EEZ Studio** for real-time monitoring and control.
+- Implemented **AWS cloud connectivity, SD card data logging, alarm management, and watchdog-based fault recovery**.
+- Performed firmware debugging, hardware integration, and system validation.
 
 ### 🛰️ Defence Research & Development Organisation (DRDO) — Intern  
 *May 2025 – June 2025 | Remote*  
@@ -71,12 +67,6 @@
 
 ---
 
-### 🛡️ Centre for Development of Advanced Computing (CDAC) — Cybersecurity Intern  
-*Jan 2025 – Feb 2025 | Remote*  
-- Gained hands-on experience in **ethical hacking techniques**: Google Dorking, port scanning, vulnerability assessment using Nmap and Metasploit.  
-- Enhanced malware detection via behavior analysis and testing methodologies.
-
----
 
 # 🏅 Highlights & Roles  
 
